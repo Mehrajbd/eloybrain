@@ -40,13 +40,13 @@ export default function CertificateProgram() {
             AI Certificate Program
           </h2>
           <p className="text-eb-lime text-xl md:text-2xl font-medium mb-12">
-            especially if you're over 40.
+            especially if you&apos;re over 40.
           </p>
 
           <div className="space-y-6 max-w-3xl mx-auto">
              <p className="text-slate-300 text-lg md:text-2xl font-light leading-relaxed">
-              <span className="text-white font-bold">28 days. 15 minutes a day.</span> In 1 week — you'll feel unstoppable. 
-              In 2 weeks — you'll know more than 90% of your colleagues. 
+              <span className="text-white font-bold">28 days. 15 minutes a day.</span> In 1 week — you&apos;ll feel unstoppable. 
+              In 2 weeks — you&apos;ll know more than 90% of your colleagues. 
               In 1 month — <span className="text-white font-bold italic underline decoration-eb-lime">certificate.</span>
             </p>
           </div>

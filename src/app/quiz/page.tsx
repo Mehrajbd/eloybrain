@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
+import NextImage from "next/image";
 import { 
   ChevronLeft, 
   ChevronRight, 
@@ -218,8 +219,8 @@ export default function QuizSectionPage() {
                             <p className="text-xs font-black text-slate-800 tracking-tighter line-clamp-1">Super Admin</p>
                             <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Instructor</p>
                         </div>
-                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-slate-200 border-2 border-white shadow-sm overflow-hidden ring-1 ring-slate-100">
-                            <img src="https://api.dicebear.com/8.x/avataaars/svg?seed=Super" alt="User" />
+                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-slate-200 border-2 border-white shadow-sm overflow-hidden ring-1 ring-slate-100 relative">
+                            <NextImage src="https://api.dicebear.com/8.x/avataaars/svg?seed=Super" alt="User Avatar" fill className="object-cover" />
                         </div>
                     </div>
                 </div>

@@ -39,7 +39,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-bold mb-6">Support</h4>
             <ul className="space-y-4">
-              <li><Link href="#" className="text-slate-500 hover:text-white transition-colors">FAQ's</Link></li>
+              <li><Link href="#" className="text-slate-500 hover:text-white transition-colors">FAQ&apos;s</Link></li>
               <li><Link href="#" className="text-slate-500 hover:text-white transition-colors">Privacy Policy</Link></li>
               <li><Link href="#" className="text-slate-500 hover:text-white transition-colors">Terms of Service</Link></li>
               <li><Link href="#" className="text-slate-500 hover:text-white transition-colors">Help Center</Link></li>

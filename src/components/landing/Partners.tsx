@@ -10,7 +10,7 @@ export default function Partners() {
   return (
     <section className="py-12 bg-white/5 border-y border-white/5 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4">
-        <p className="text-center text-eb-lime/40 text-xs font-bold uppercase tracking-[0.3em] mb-8">Tools You'll Master</p>
+        <p className="text-center text-eb-lime/40 text-xs font-bold uppercase tracking-[0.3em] mb-8">Tools You&apos;ll Master</p>
         <motion.div 
           className="flex items-center justify-around gap-12 flex-wrap"
           initial={{ opacity: 0 }}

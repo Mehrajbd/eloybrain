@@ -47,7 +47,7 @@ export default function FAQ() {
                             Frequently Asked <br /> Questions
                         </h2>
                         <p className="text-slate-400 text-lg">
-                            We've answered the most common questions to help you get started with your AI journey.
+                            We&apos;ve answered the most common questions to help you get started with your AI journey.
                         </p>
                     </div>
                 </div>

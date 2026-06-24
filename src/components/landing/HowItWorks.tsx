@@ -45,7 +45,7 @@ export default function HowItWorks() {
             Our Programs Are the <br /> Best Choice for Learning
           </h2>
           <p className="text-slate-400 text-lg mb-8 leading-relaxed">
-            We don't just provide content; we provide an experience. Our programs are
+            We don&apos;t just provide content; we provide an experience. Our programs are
             meticulously crafted by industry experts to ensure you gain practical, 
             marketable skills that setting you apart in the AI revolution.
           </p>

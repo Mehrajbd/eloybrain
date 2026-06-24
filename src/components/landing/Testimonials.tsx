@@ -37,7 +37,7 @@ export default function Testimonials() {
                     OUR TESTIMONIALS
                 </span>
                 <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-                    Here's What <br /> Our Users Say
+                    Here&apos;s What <br /> Our Users Say
                 </h2>
                 <Button variant="primary" size="lg" className="rounded-full">
                     VIEW ALL REVIEWS
@@ -67,7 +67,7 @@ export default function Testimonials() {
                             </div>
                         </div>
                         <p className="text-slate-300 text-sm italic mb-6 leading-relaxed">
-                            "{review.content}"
+                            &quot;{review.content}&quot;
                         </p>
                         <div className="flex gap-1 text-eb-lime">
                             {[...Array(review.rating)].map((_, j) => (
