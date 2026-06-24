@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #0A0118;
+    --foreground: #F8FAFC;
+    --eb-lime: #D4FF37;
+    --eb-purple: #8B5CF6;
+    --eb-violet: #7C3AED;
+    --eb-card: #160C2C;
+  }
+
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-outfit), var(--font-inter), sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0A0118;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #8B5CF6;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #D4FF37;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-gradient-to-r from-eb-lime to-white bg-clip-text text-transparent;
+  }
+
+  .gradient-purple {
+    @apply bg-gradient-to-br from-eb-purple to-eb-violet;
+  }
+
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+
+  .glass-purple {
+    @apply bg-eb-purple/10 backdrop-blur-md border border-eb-purple/20;
+  }
+
+  .glass-card {
+    @apply bg-[#160C2C]/80 backdrop-blur-xl border border-white/10;
+  }
+
+  .card-hover {
+    @apply transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-eb-purple/20;
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 60px rgba(139, 92, 246, 0.2);
+  }
+
+  .glow-lime {
+    box-shadow: 0 0 40px rgba(212, 255, 55, 0.2);
+  }
+
+  .section-padding {
+    @apply py-24 px-4 sm:px-6 lg:px-8;
+  }
+
+  .container-max {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .btn-primary {
+    @apply bg-eb-lime text-black font-bold py-3 px-8 rounded-full hover:scale-105 transition-transform duration-300 flex items-center justify-center gap-2;
+  }
+
+  .btn-outline {
+    @apply border border-white/20 text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-black transition-all duration-300 flex items-center justify-center gap-2;
+  }
+
+  .badge-lime {
+    @apply bg-eb-lime/10 text-eb-lime text-sm font-semibold px-4 py-1 rounded-full border border-eb-lime/20;
+  }
+}
